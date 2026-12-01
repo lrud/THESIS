@@ -23,7 +23,7 @@ from scripts.data_collection.researchbitcoin_data import ResearchBitcoinCollecto
 # Configuration
 INPUT_FILE = "data/processed/bitcoin_lstm_features_v1.2_complete_with_jumps.csv"
 OUTPUT_FILE = "data/processed/bitcoin_lstm_features_v1.3_complete_fixed.csv"
-API_TOKEN = "77849f7f-ba06-43fc-98cc-0b7dcfe5e313"  # Tier 1 token
+API_TOKEN = os.getenv("RESEARCH_BITCOIN_API_TOKEN")  # Tier 1 token (rotated 2026-11-30; old value removed from source)
 
 print("="*80)
 print("METHODOLOGY FIXES FOR v1.2 DATASET")
